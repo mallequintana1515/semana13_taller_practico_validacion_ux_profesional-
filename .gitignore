@@ -1,0 +1,11 @@
+# Archivos temporales
+.DS_Store
+Thumbs.db
+*.log
+
+# Si el estudiante crea dependencias opcionales
+node_modules/
+
+# Exportaciones generadas
+registros_semana13.json
+registros_semana13.csv
